@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+# -*- codng: utf-8 -*-
 from docx import Document
 
 doc = Document()
@@ -93,3 +93,4 @@ doc.add_paragraph(
 filename = "План-конспект_урока_Театр_и_кино_для_5-9_классов.docx"
 doc.save(filename)
 print(f"Документ сохранен как {filename}")
+
